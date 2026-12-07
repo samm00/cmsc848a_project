@@ -100,6 +100,8 @@ As in the original work, we ran a brief post-survey to gather participant feedba
 1. Participants by and large found backtranslation to be the most helpful, have the least mental burden, and are most likely to choose to use that method in the future. This is despite the fact that the actual benefits of doing so don't seem to bear out in our findings.
 2. We found very little difference between the time-unlimited and time-limited treatment groups, indicating that our method of stress simulation did not much impact their percieved use of these tools.
 
+Four participants elected to provide a brief qualitative response to further explain their decisions for the helpfulness rating. Ultimately, these participants complained that the mechanisms other than Backtranslation, especially Error Highlighting, felt nearly useless to them, as they felt it did not give them much additional information that was useful in decision making.
+
 #### Mental Burden
 
 *Question text: How much mental burden (e.g., thinking, deciding) did you experience while using each type of AI?*
