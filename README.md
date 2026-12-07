@@ -81,12 +81,17 @@ The results for confidence weighted accuracy are shown below. We note four key t
 3. Once again, we note that LLM Explanations generally yielded greater accuracy gains than Backtranslations.
 4. There does not seem to be a significant pattern in the difference between time-unlimitied and time-limited results. This may very well be from a number of responses that is less than sufficient for this analysis.
 
-<!-- ![Decision Accuracy - No Time Limit](charts/dec_acc_none.png){width=50%}
-![Decision Accuracy - 60 Seconds](charts/dec_acc_60.png){width=50%} -->
-
 <img src="charts/cwa_none.png" alt="Confidence Weighted Accuracy - No Time Limit" width="50%"><img src="charts/cwa_60.png" alt="Confidence Weighted Accuracy - 60 Seconds" width="50%">
 
 *Note that when bars appear missing, it just means that the score for that bar is 0*
+
+### Switch Percentage
+
+The results for switch percentage are shown below. We note two key takeaways from these results:
+1. LLM Explanations generally yielded better relinace patterns
+2. Participants showed poorer reliance patterns in the time-limited conditions, possibly indicating that the simulated stress did impact their decision making negatively.
+
+<img src="charts/switch_none.png" alt="Switch Percentage Breakdown - No Time Limit" width="50%"><img src="charts/switch_60.png" alt="Switch Percentage Breakdown - 60 Seconds" width="50%">
 
 ## Takeaways & Limitations
 
