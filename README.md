@@ -62,7 +62,10 @@ We elicited responses from 22 participants. The raw results from the survey can 
 
 ### Decision Accuracy
 
-The results for decision accuracy 
+The results for decision accuracy are shown below. We note a few key takewayas from these results:
+1. Unlike in the original paper, we do not observe that the independent assesments across treatments are contained within a reasonable margin. Our best explanation for this is that we simply did not elicit enoiugh responses to have robust results.
+2. With the exception of Error Highlighting in the time-limited condition, AI assistance generally resulted in improved decision accuracy. 
+3. Unlike the original paper, we note that LLM Explanations generally yielded greater accuracy gains than Backtranslations.
 
 <!-- ![Decision Accuracy - No Time Limit](charts/dec_acc_none.png){width=50%}
 ![Decision Accuracy - 60 Seconds](charts/dec_acc_60.png){width=50%} -->
@@ -70,6 +73,10 @@ The results for decision accuracy
 <img src="charts/dec_acc_none.png" alt="Decision Accuracy - No Time Limit" width="50%"><img src="charts/dec_acc_60.png" alt="Decision Accuracy - 60 Seconds" width="50%">
 
 ## Takeaways & Limitations
+
+Potential confounds
+- lack of participants
+- participants disagreeing with baselines
 
 ## References
 
