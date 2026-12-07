@@ -38,7 +38,7 @@ To that end, we aim to test this by rerunning the original experiment run by the
 
 ## Experimental Design & Methodology
 
-Our experimental design is almost exactly the same as the original paper, with four modifications:
+Our experimental design is almost exactly the same as the original paper, with four key modifications:
 1. We split the participants into two groups, those who have a time limit, and those who do not. Participants assigned to the time limit group recieve a modified experiemtnal scenario, where they are instructed that they are on a time crunch and that it is vital that they provide responses quickly.
 2. Due to our initial expectations to have a lower number of participants, we modify the original betwen-subjects design to be within-subjects. Rather than have each participant be assigned one feedback mechanism, we use a balanced latin square so that each participant sees each treatment the same amount of times, and each question is paired with each AI feedback mechanism equally across participants. 
 3. Due to participant-related constraints, we pick eight sentence pairs from the dataset used in the orignal paper to keep our study short.
@@ -46,9 +46,19 @@ Our experimental design is almost exactly the same as the original paper, with f
 
 A copy of our survey can be found in `survey.qsf`. A word document containing all the questions we asked participants can be found in `survey.docx`, and a visual representation of our survey flow and randomization scheme can found in `survey_flow.pdf`. 
 
+### Hypotheses
+
+1. The results of the original study will be upheld
+2. The addition of stress will cuase participants to make more errors.
+3. The addition of stress will cuase participants to have more reliance on feedback mechanisms that have lower mental burden to use.
+
+### Data
+
+The eight sentences and translations we used were sampled from the data used in the original study. We generated our own Error Highlighting and LLM explanations by prompting Sonnet 5. We used Google Translate to generate the backtranslations. Lastly, we somewhat crudely recreated the AskQE framework to generate Q&A Tables using separate instances of prompting Sonnet 5. The full dataset we used in the survey is collected into `curated_translations_and_feedback.csv`.
+
 ## Results
 
-We elicited responses from 2? participants
+We elicited responses from 22 participants. The raw results from the survey can be found in `full_survey_results.csv`. 
 
 ## Takeaways & Limitations
 
