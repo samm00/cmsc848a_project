@@ -4,10 +4,6 @@
 
 **Paper reproduced and tested:** [Should I Share this Translation? Evaluating Quality Feedback for User Reliance on Machine Translation](https://aclanthology.org/2025.emnlp-main.606/) (Ki et al., EMNLP 2025)
 
-## Intstructions
-
-Deliverables — graded separately. The repository, with a two-page README, carries the substance (25%) and is graded on five lines: the claim you tested, what you did, what happened, what you conclude, and honesty about what didn't work. The 12-minute team talk on December 1 and December 8 (slides allowed — the one presentation where they are) is graded as a presentation (15%): a clear claim, a clean story, evidence shown honestly, and landing on time. Negative results are explicitly welcome — "the result does not replicate under X" is a finding.
-
 ## Background & Motivation
 
 ### Prior Work
