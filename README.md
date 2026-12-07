@@ -62,10 +62,11 @@ We elicited responses from 22 participants. The raw results from the survey can 
 
 ### Decision Accuracy
 
-The results for decision accuracy are shown below. We note three key takeaways from these results:
+The results for decision accuracy are shown below. We note four key takeaways from these results:
 1. Unlike in the original paper, we do not observe that the independent assesments across treatments are contained within a reasonable margin. Our best explanation for this is that we simply did not elicit enoiugh responses to have robust results.
 2. With the exception of Error Highlighting in the time-limited condition, AI assistance generally resulted in improved decision accuracy. 
 3. Unlike the original paper, we note that LLM Explanations generally yielded greater accuracy gains than Backtranslations.
+4. There does not seem to be much difference between the time-unlimitied and time-limited results.
 
 <!-- ![Decision Accuracy - No Time Limit](charts/dec_acc_none.png){width=50%}
 ![Decision Accuracy - 60 Seconds](charts/dec_acc_60.png){width=50%} -->
@@ -74,7 +75,7 @@ The results for decision accuracy are shown below. We note three key takeaways f
 
 ### Confidence Weighted Accuracy
 
-The results for confidence weighted accuracy are shown below. We note three key takeaways from these results:
+The results for confidence weighted accuracy are shown below. We note four key takeaways from these results:
 1. As with decision weighted accuracy, we do not observe that the independent assesments across treatments are contained within a reasonable margin. 
 2. When accounting for confidence, we find that accross the board, AI assistance generally resulted in improved accuracy, with the notable exception of Backtranslation under a time limit. 
 3. Once again, we note that LLM Explanations generally yielded greater accuracy gains than Backtranslations.
