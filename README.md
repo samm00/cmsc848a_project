@@ -96,7 +96,7 @@ The results for switch percentage are shown below. We note two key takeaways fro
 ### Post Survey
 
 As in the original work, we ran a brief post-survey to gather participant feedback. The results are shown below. We note two key takeaways from these results:
-1. Participants by and large found backtranslation to be the most helpful, have the least mental burden, and are most likely to choose to use that method in the future. This is despite the fact that the actual benefits of doing so don't seem to bear out in reality.
+1. Participants by and large found backtranslation to be the most helpful, have the least mental burden, and are most likely to choose to use that method in the future. This is despite the fact that the actual benefits of doing so don't seem to bear out in our findings.
 2. We found very little difference between the time-unlimited and time-limited treatment groups, indicating that our method of stress simulation did not much impact their percieved use of these tools.
 
 #### Mental Burden
