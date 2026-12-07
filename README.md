@@ -88,16 +88,42 @@ The results for confidence weighted accuracy are shown below. We note four key t
 ### Switch Percentage
 
 The results for switch percentage are shown below. We note two key takeaways from these results:
-1. LLM Explanations generally yielded better relinace patterns
+1. LLM Explanations generally yielded better reliance patterns
 2. Participants showed poorer reliance patterns in the time-limited conditions, possibly indicating that the simulated stress did impact their decision making negatively.
 
 <img src="charts/switch_none.png" alt="Switch Percentage Breakdown - No Time Limit" width="50%"><img src="charts/switch_60.png" alt="Switch Percentage Breakdown - 60 Seconds" width="50%">
+
+### Post Survey
+
+As in the original work, we ran a brief post-survey to gather participant feedback. The results are shown below. We note two key takeaways from these results:
+1. Participants by and large found backtranslation to be the most helpful, have the least mental burden, and are most likely to choose to use that method in the future. This is despite the fact that the actual benefits of doing so don't seem to bear out in reality.
+2. We found very little difference between the time-unlimited and time-limited treatment groups, indicating that our method of stress simulation did not much impact their percieved use of these tools.
+
+#### Mental Burden
+
+*Question text: How much mental burden (e.g., thinking, deciding) did you experience while using each type of AI?*
+
+<img src="charts/mental_none.png" alt="Mental Burden - No Time Limit" width="50%"><img src="charts/mental_60.png" alt="Mental Burden - 60 Seconds" width="50%">
+
+#### Helpfulness
+
+*Question text: How helpful did you find each type of AI in assisting the Spanish translation quality assessment?*
+
+<img src="charts/help_none.png" alt="Helpfulness - No Time Limit" width="50%"><img src="charts/help_60.png" alt="Helpfulness - 60 Seconds" width="50%">
+
+#### Future Use
+
+*Question text: Would you use each type of AI again in the future?*
+
+<img src="charts/future_none.png" alt="Future Use - No Time Limit" width="50%"><img src="charts/future_60.png" alt="Future Use - 60 Seconds" width="50%">
 
 ## Takeaways & Limitations
 
 Potential confounds
 - lack of participants
 - participants disagreeing with baselines
+
+Bias in post survey against AI
 
 ## References
 
