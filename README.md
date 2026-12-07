@@ -64,8 +64,10 @@ We elicited responses from 22 participants. The raw results from the survey can 
 
 The results for decision accuracy 
 
-![Decision Accuracy - No Time Limit](charts/dec_acc_none.png){width=50%}
-![Decision Accuracy - 60 Seconds](charts/dec_acc_60.png){width=50%}
+<!-- ![Decision Accuracy - No Time Limit](charts/dec_acc_none.png){width=50%}
+![Decision Accuracy - 60 Seconds](charts/dec_acc_60.png){width=50%} -->
+
+<img src="charts/dec_acc_none.png" alt="Decision Accuracy - No Time Limit" width="50%"><img src="charts/dec_acc_60.png" alt="Decision Accuracy - 60 Seconds" width="50%">
 
 ## Takeaways & Limitations
 
