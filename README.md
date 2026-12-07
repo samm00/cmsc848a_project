@@ -58,7 +58,7 @@ The eight sentences and translations we used were sampled from the data used in 
 
 ## Results
 
-We elicited responses from 22 participants. The raw results from the survey can be found in `full_survey_results.csv`. 
+We elicited responses from 22 participants. The raw results from the survey can be found in `full_survey_results.csv`. The code used to calculate and generate the resulst can be found in `stats.ipynb`.
 
 ## Takeaways & Limitations
 
