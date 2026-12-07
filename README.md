@@ -78,6 +78,7 @@ The results for confidence weighted accuracy are shown below. We note three key 
 1. As with decision weighted accuracy, we do not observe that the independent assesments across treatments are contained within a reasonable margin. 
 2. When accounting for confidence, we find that accross the board, AI assistance generally resulted in improved accuracy, with the notable exception of Backtranslation under a time limit. 
 3. Once again, we note that LLM Explanations generally yielded greater accuracy gains than Backtranslations.
+4. There does not seem to be a significant pattern in the difference between time-unlimitied and time-limited results. This may very well be from a number of responses that is less than sufficient for this analysis.
 
 <!-- ![Decision Accuracy - No Time Limit](charts/dec_acc_none.png){width=50%}
 ![Decision Accuracy - 60 Seconds](charts/dec_acc_60.png){width=50%} -->
