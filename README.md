@@ -49,8 +49,8 @@ A copy of our survey can be found in `survey.qsf`. A word document containing al
 ### Hypotheses
 
 1. The results of the original study will be upheld
-2. The addition of stress will cuase participants to make more errors.
-3. The addition of stress will cuase participants to have more reliance on feedback mechanisms that have lower mental burden to use.
+2. The addition of stress will cause participants to make more errors.
+3. The addition of stress will cause participants to have more reliance on feedback mechanisms that have lower mental burden to use.
 
 ### Data
 
@@ -87,9 +87,10 @@ The results for confidence weighted accuracy are shown below. We note four key t
 
 ### Switch Percentage
 
-The results for switch percentage are shown below. We note two key takeaways from these results:
+The results for switch percentage are shown below. We note three key takeaways from these results:
 1. LLM Explanations generally yielded better reliance patterns
 2. Participants showed poorer reliance patterns in the time-limited conditions, possibly indicating that the simulated stress did impact their decision making negatively.
+3. Underreliance on the AI feedback was larger in the time-limited condition, indicating that the simulated stress caused participants to be less likely to accept AI recommendations.
 
 <img src="charts/switch_none.png" alt="Switch Percentage Breakdown - No Time Limit" width="50%"><img src="charts/switch_60.png" alt="Switch Percentage Breakdown - 60 Seconds" width="50%">
 
@@ -117,13 +118,11 @@ As in the original work, we ran a brief post-survey to gather participant feedba
 
 <img src="charts/future_none.png" alt="Future Use - No Time Limit" width="50%"><img src="charts/future_60.png" alt="Future Use - 60 Seconds" width="50%">
 
-## Takeaways & Limitations
+## Conclusions & Limitations
 
-Potential confounds
-- lack of participants
-- participants disagreeing with baselines
+We could not directly confirm the results of the original paper, as LLM Explanations, an explicit feedback mechanism, did perform better than Backtranslation, an implicit feedback mechanism. Further, we observed that setting a time limit of 60 seconds yielded less accurate desicion making only with Error Highlighting, and no other feedback mechanism. At the same time, we did not observe that setting a time limit of 60 seconds yielded higher reliance on AI feedback, and we in fact found the opposite. Lastly, we found that despite lower performance, participants still preferred Backtranslation over the other feedback mechanisms.
 
-Bias in post survey against AI
+There are two limitations of this work we wish to address. First is a lack of sufficient participants. We acknowledge that the statistical power of our results is quite limited due to our small sample and treatment group sizes. Second, we did not account for any prior biases that participants may have had towards generative AI, which may have skewed perception of the AI feedback mechanisms nonuniformly.
 
 ## References
 
