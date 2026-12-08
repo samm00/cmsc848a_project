@@ -54,15 +54,15 @@ The eight sentences and translations we used were sampled from the data used in 
 
 ## Results
 
-We elicited responses from 22 participants. The raw results from the survey can be found in `full_survey_results.csv`. The code used to calculate and generate the results can be found in `stats.ipynb`.
+We elicited responses from 24 participants (15 in the time-unlimited group and 9 in the time-limited group; 14 and 9 respectively provided complete paired responses used in the significance tests). The raw results from the survey can be found in `full_survey_results.csv`. The code used to calculate and generate the results can be found in `stats.ipynb`.
 
 ### Decision Accuracy
 
-The results for decision accuracy are shown below. We note four key takeaways from these results:
-1. Unlike in the original paper, we do not observe that the independent assesments across treatments are contained within a reasonable margin. Our best explanation for this is that we simply did not elicit enoiugh responses to have robust results.
+The results for decision accuracy are shown below. Accuracy is the share of all individual judgments that matched the gold label, pooled across the eight sentences. Asterisks mark AI-assisted gains that are significant under a paired t-test (* p < 0.05; see [Statistical Significance](#statistical-significance)). We note four key takeaways from these results:
+1. Unlike in the original paper, we do not observe that the independent assesments across treatments are contained within a reasonable margin, at least without a time limit (0.46 to 0.79). Our best explanation for this is that we simply did not elicit enoiugh responses to have robust results.
 2. With the exception of Error Highlighting in the time-limited condition, AI assistance generally resulted in improved decision accuracy. 
-3. Unlike the original paper, we note that LLM Explanations generally yielded greater accuracy gains than Backtranslations.
-4. There does not seem to be much difference between the time-unlimitied and time-limited results.
+3. Unlike the original paper, LLM Explanations yielded the highest AI-assisted accuracy in both conditions (0.89 without a time limit, 0.83 with a time limit), ahead of Backtranslation (0.79 and 0.76). Under a time limit, LLM Explanations also produced the largest gain (0.56 → 0.83), the only significant change in decision accuracy.
+4. There does not seem to be much difference between the time-unlimitied and time-limited results, apart from Error Highlighting, whose accuracy dropped after assistance under a time limit (0.63 → 0.50).
 
 <!-- ![Decision Accuracy - No Time Limit](charts/dec_acc_none.png){width=50%}
 ![Decision Accuracy - 60 Seconds](charts/dec_acc_60.png){width=50%} -->
@@ -71,32 +71,44 @@ The results for decision accuracy are shown below. We note four key takeaways fr
 
 ### Confidence Weighted Accuracy
 
-The results for confidence weighted accuracy are shown below. We note four key takeaways from these results:
-1. As with decision weighted accuracy, we do not observe that the independent assesments across treatments are contained within a reasonable margin. 
-2. When accounting for confidence, we find that accross the board, AI assistance generally resulted in improved accuracy, with the notable exception of Backtranslation under a time limit. 
-3. Once again, we note that LLM Explanations generally yielded greater accuracy gains than Backtranslations.
-4. There does not seem to be a significant pattern in the difference between time-unlimitied and time-limited results. This may very well be from a number of responses that is less than sufficient for this analysis.
+The results for confidence weighted accuracy are shown below. For each response, we score +confidence/5 if the decision was correct and −confidence/5 if it was incorrect, so scores range from −1 to 1 (computed as (2 × accuracy − 1) × confidence / 5). Asterisks mark AI-assisted gains that are significant under a paired t-test (* p < 0.05; see [Statistical Significance](#statistical-significance)). We note four key takeaways from these results:
+1. As with decision accuracy, we do not observe that the independent assesments across treatments are contained within a reasonable margin (0.03 to 0.33 without a time limit, 0.04 to 0.35 with a time limit).
+2. When accounting for confidence, we find that AI assistance improved accuracy for every mechanism, with the notable exception of Error Highlighting under a time limit, where the score fell below zero (0.07 → −0.06). Without a time limit, the gains for Error Highlighting, Backtranslation and QA Tables were significant.
+3. LLM Explanations yielded the highest AI-assisted score in both conditions (0.51 and 0.50). Without a time limit, Backtranslation produced a larger gain than LLM Explanations (+0.32 vs. +0.18), but under a time limit the pattern reversed (+0.09 vs. +0.34), and LLM Explanations were the only mechanism with a significant gain.
+4. The time limit appears to hurt Error Highlighting and Backtranslation the most, while LLM Explanations held up well. This may very well be from a number of responses that is less than sufficient for this analysis.
 
 <img src="charts/cwa_none.png" alt="Confidence Weighted Accuracy - No Time Limit" width="50%"><img src="charts/cwa_60.png" alt="Confidence Weighted Accuracy - 60 Seconds" width="50%">
-
-*Note that when bars appear missing, it just means that the score for that bar is 0*
 
 ### Switch Percentage
 
 The results for switch percentage are shown below. We note three key takeaways from these results:
 1. LLM Explanations generally yielded better reliance patterns
-2. Participants showed poorer reliance patterns in the time-limited conditions, possibly indicating that the simulated stress did impact their decision making negatively.
-3. Underreliance on the AI feedback was larger in the time-limited condition, indicating that the simulated stress caused participants to be less likely to accept AI recommendations.
+2. Participants showed poorer reliance patterns in the time-limited conditions for every mechanism except QA Tables, possibly indicating that the simulated stress did impact their decision making negatively. The drop was largest for Error Highlighting, where appropriate reliance fell from 70% to 56%.
+3. Underreliance on the AI feedback was larger in the time-limited condition for LLM Explanations (3% → 17%) and Backtranslation (7% → 17%), indicating that the simulated stress caused participants to be less likely to accept AI recommendations. Underreliance stayed roughly the same for Error Highlighting and slightly decreased for QA Tables.
 
 <img src="charts/switch_none.png" alt="Switch Percentage Breakdown - No Time Limit" width="50%"><img src="charts/switch_60.png" alt="Switch Percentage Breakdown - 60 Seconds" width="50%">
+
+### Statistical Significance
+
+To test whether AI assistance changed participants' judgments, we ran two-sided paired t-tests comparing each participant's independent and AI-assisted response to the same sentence, separately for each feedback mechanism and time-limit condition. Confidence weighted accuracy is computed as described above. The results that reached significance (p < 0.05) are shown below:
+
+| Condition | Mechanism | Metric | Independent | AI-assisted | p |
+|---|---|---|---|---|---|
+| No time limit | Error Highlighting | Confidence Weighted Accuracy | 0.079 | 0.329 | 0.038 |
+| No time limit | Backtranslation | Confidence Weighted Accuracy | 0.150 | 0.471 | 0.048 |
+| No time limit | QA Table | Confidence Weighted Accuracy | 0.030 | 0.319 | 0.040 |
+| 60 seconds | LLM Explanation | Decision Accuracy | 0.556 | 0.833 | 0.020 |
+| 60 seconds | LLM Explanation | Confidence Weighted Accuracy | 0.156 | 0.500 | 0.033 |
+
+No other comparison reached significance; the decision accuracy gain for Error Highlighting without a time limit came close (p = 0.057). These tests treat each participant's two responses per mechanism as independent pairs and are not corrected for multiple comparisons (16 tests), so they should be read as exploratory. Under a Bonferroni correction, none would remain significant.
 
 ### Post Survey
 
 As in the original work, we ran a brief post-survey to gather participant feedback. The results are shown below. We note two key takeaways from these results:
 1. Participants by and large found backtranslation to be the most helpful, have the least mental burden, and are most likely to choose to use that method in the future. This is despite the fact that the actual benefits of doing so don't seem to bear out in our findings.
-2. We found very little difference between the time-unlimited and time-limited treatment groups, indicating that our method of stress simulation did not much impact their percieved use of these tools.
+2. We found very little difference between the time-unlimited and time-limited treatment groups, indicating that our method of stress simulation did not much impact their percieved use of these tools. If anything, participants in the time-limited group reported slightly lower mental burden for every mechanism.
 
-Four participants elected to provide a brief qualitative response to further explain their decisions for the helpfulness rating. Ultimately, these participants complained that the mechanisms other than Backtranslation, especially Error Highlighting, felt nearly useless to them, as they felt it did not give them much additional information that was useful in decision making.
+Five participants elected to provide a brief qualitative response to further explain their decisions for the helpfulness rating. Most of these participants complained that the mechanisms other than Backtranslation, especially Error Highlighting, felt nearly useless to them, as they felt it did not give them much additional information that was useful in decision making. One participant, however, found error detection and highlighting helpful, alongside comparison-based mechanisms.
 
 #### Mental Burden
 
@@ -120,7 +132,7 @@ Four participants elected to provide a brief qualitative response to further exp
 
 We could not directly confirm the results of the original paper, as LLM Explanations, an explicit feedback mechanism, did perform better than Backtranslation, an implicit feedback mechanism. Further, we observed that setting a time limit of 60 seconds yielded less accurate desicion making only with Error Highlighting, and no other feedback mechanism. At the same time, we did not observe that setting a time limit of 60 seconds yielded higher reliance on AI feedback, and we in fact found the opposite. Lastly, we found that despite lower performance, participants still preferred Backtranslation over the other feedback mechanisms.
 
-There are two limitations of this work we wish to address. First is a lack of sufficient participants. We acknowledge that the statistical power of our results is quite limited due to our small sample and treatment group sizes. Second, we did not account for any prior biases that participants may have had towards generative AI, which may have skewed perception of the AI feedback mechanisms nonuniformly.
+There are two limitations of this work we wish to address. First is a lack of sufficient participants. We acknowledge that the statistical power of our results is quite limited due to our small sample and treatment group sizes. Only a handful of the paired comparisons reached significance, and none survive correction for multiple comparisons. Second, we did not account for any prior biases that participants may have had towards generative AI, which may have skewed perception of the AI feedback mechanisms nonuniformly.
 
 ## References
 
