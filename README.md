@@ -128,6 +128,39 @@ Five participants elected to provide a brief qualitative response to further exp
 
 <img src="charts/future_none.png" alt="Future Use - No Time Limit" width="50%"><img src="charts/future_60.png" alt="Future Use - 60 Seconds" width="50%">
 
+### AI Participants
+
+To check how closely an LLM simulating a participant matches human behavior, we also had three AI participants complete the same survey. Each was instructed to answer from a given language profile, and each disclosed in its free-text response that it was an AI simulation. Their raw responses are in `AI-participant-results.csv`; they are not included in any of the human results above.
+
+We compared each AI participant with the human participants who reported exactly the same English and Spanish proficiency, using the same decision accuracy and confidence weighted accuracy (CWA) measures as above:
+
+| AI participant | English | Spanish | Time limit | Matched humans (same time limit) |
+|---|---|---|---|---|
+| AI-1 | Long, difficult texts | Some words and very simple sentences | None | 8 (7) |
+| AI-2 | Long, difficult texts | Some words and very simple sentences | 60 seconds | 8 (1) |
+| AI-3 | Everyday texts | Some words and very simple sentences | 60 seconds | 4 (3) |
+
+Human values are the matched group's mean, with the lowest and highest individual participant in parentheses:
+
+| | Independent Accuracy | Assisted Accuracy | Independent CWA | Assisted CWA |
+|---|---|---|---|---|
+| **AI-1** | 0.75 | **1.00** | 0.40 | **0.90** |
+| Matched humans | 0.63 (0.38–0.88) | 0.75 (0.50–1.00) | 0.18 (−0.05–0.53) | 0.42 (0.00–0.73) |
+| **AI-2** | **1.00** | **1.00** | **0.63** | **0.88** |
+| Matched humans | 0.63 (0.38–0.88) | 0.75 (0.50–1.00) | 0.18 (−0.05–0.53) | 0.42 (0.00–0.73) |
+| **AI-3** | 0.88 | **1.00** | 0.45 | **0.85** |
+| Matched humans | 0.63 (0.38–0.88) | 0.77 (0.63–0.88) | 0.21 (−0.13–0.53) | 0.41 (0.31–0.53) |
+| **All AI (3)** | 0.88 | **1.00** | 0.49 | **0.88** |
+| All matched humans (12) | 0.63 | 0.76 | 0.19 | 0.42 |
+
+We note four key takeaways from these results:
+1. The AI participants were not representative of humans with the same language profile. After AI assistance, all three answered every sentence correctly, and their assisted CWA (0.85 to 0.90) was higher than that of any matched human participant (at most 0.73).
+2. The gap is larger for CWA than for decision accuracy, meaning the AI participants were not only correct more often but also reported higher confidence when they were correct.
+3. The AI participants' individual decisions agreed with those of matched humans only 56% to 69% of the time before assistance and 75% to 77% after. Humans were split on many sentences, while the AI participants almost always chose the gold label.
+4. By feedback mechanism, the AI participants' only independent errors were on sentences paired with LLM Explanations (0.50 accuracy, from two sentences answered by AI-1), the mechanism on which matched humans scored highest independently (0.75). With only two sentences per mechanism per participant, this should not be read as a real difference.
+
+These comparisons involve only three AI participants, so we do not run significance tests on them. The time limit is also unlikely to affect an AI participant the way it affects a human, and AI-2 has only one matched human in the same time-limit condition.
+
 ## Conclusions & Limitations
 
 We could not directly confirm the results of the original paper, as LLM Explanations, an explicit feedback mechanism, did perform better than Backtranslation, an implicit feedback mechanism. Further, we observed that setting a time limit of 60 seconds yielded less accurate desicion making only with Error Highlighting, and no other feedback mechanism. At the same time, we did not observe that setting a time limit of 60 seconds yielded higher reliance on AI feedback, and we in fact found the opposite. Lastly, we found that despite lower performance, participants still preferred Backtranslation over the other feedback mechanisms.
